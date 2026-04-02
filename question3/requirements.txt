@@ -1,0 +1,25 @@
+# q3/ – Sound Check Ethical Auditing Requirements
+# ─────────────────────────────────────────────────
+# Core
+torch>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Optional: Hugging Face Common Voice dataset
+datasets>=2.14.0
+huggingface_hub>=0.17.0
+
+# Optional: DNSMOS ONNX
+# onnxruntime>=1.16.0
+
+# Optional: VGGish embeddings for FAD
+# torchvggish>=0.1.0
+
+# PDF generation (for report)
+reportlab>=4.0.0
